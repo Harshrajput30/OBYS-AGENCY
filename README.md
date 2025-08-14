@@ -32,11 +32,11 @@ To achieve these goals, Obys Agency employs a unique combination of design and d
 🧰 Tech Stack Table
 --------------------
 
-| **Frontend** | **Backend** | **Tools** |
+| **Frontend** | **Tools** |
 | --- | --- | --- |
 | HTML5 | - | CSS3, JavaScript, Locomotive Scroll |
 | CSS3 | - | GSAP, ScrollTrigger |
-| JavaScript | - | Webpack, Babel |
+| JavaScript |
 
 📁 Project Structure
 --------------------
@@ -55,7 +55,7 @@ To achieve these goals, Obys Agency employs a unique combination of design and d
 
 To run Obys Agency, follow these steps:
 
-1. Clone the repository: `git clone https://github.com/your-username/Obys-Agency.git`
+1. Clone the repository: `(https://github.com/Harshrajput30/OBYS-AGENCY)`
 2. Install dependencies: `npm install`
 3. Build the project: `npm run build`
 4. Start the development server: `npm run start`
@@ -75,4 +75,5 @@ To test Obys Agency, follow these steps:
 
 
 Obys Agency is licensed under the MIT License. You are free to use, modify, and distribute the project as you see fit, provided that you include the original copyright notice and license terms.
+
 
